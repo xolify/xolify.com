@@ -18,9 +18,10 @@ npm run build   # static site in ./out — upload anywhere (Vercel, Netlify, Clo
 | --- | --- |
 | `xolify-logo.svg` / `.png` | Full logo for light backgrounds |
 | `xolify-logo-white.svg` / `.png` | Full logo for dark backgrounds |
-| `xolify-logo-mono-black.svg`, `xolify-logo-mono-white.svg` | Single-colour versions (print, on green) |
-| `xolify-mark.svg`, `xolify-mark-{32,192,512}.png` | App icon / avatar (green tile, white cube) |
-| `xolify-mark-outline.svg` | Bare green cube, no tile |
+| `xolify-logo-reversed.svg` / `.png` | All white, for green backgrounds (the original style) |
+| `xolify-logo-mono-black.svg` | Single colour, black |
+| `xolify-mark.svg`, `xolify-mark-white.svg`, `xolify-mark-black.svg` | The cube on its own |
+| `xolify-app-icon.svg`, `xolify-app-icon-{192,512}.png` | Square app icon (green tile, white cube) |
 | `xolify-wordmark.svg` | "Xolify" on its own |
 
 The wordmark is Roboto Slab 500 converted to outlines, so the files need no font installed.
